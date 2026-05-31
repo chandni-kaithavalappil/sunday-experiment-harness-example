@@ -1,0 +1,26 @@
+{
+  "name": "support-triage-harness",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "triage": "npm run build --silent && node dist/index.js triage",
+    "eval": "npm run build --silent && node dist/index.js eval",
+    "stage": "npm run build --silent && node dist/index.js stage",
+    "eval-stage": "npm run build --silent && node dist/index.js eval-stage",
+    "compare-stages": "npm run build --silent && node dist/index.js compare-stages",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "^2.7.0",
+    "dotenv": "^16.4.7",
+    "openai": "^4.80.1",
+    "zod": "^3.24.1",
+    "zod-to-json-schema": "^3.25.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.7",
+    "typescript": "^5.7.3"
+  }
+}
