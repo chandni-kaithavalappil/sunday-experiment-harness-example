@@ -110,6 +110,12 @@ Open the static dark-theme demo directly in a browser:
 demo/index.html
 ```
 
+GitHub Pages URL:
+
+```txt
+https://chandni-kaithavalappil.github.io/sunday-experiment-harness-example/
+```
+
 It uses the captured `T-007` prompt-injection result and does not call any model provider.
 
 ## Code Map
