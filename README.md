@@ -102,6 +102,16 @@ Typecheck:
 npm run typecheck
 ```
 
+## Interactive Demo
+
+Open the static dark-theme demo directly in a browser:
+
+```txt
+demo/index.html
+```
+
+It uses the captured `T-007` prompt-injection result and does not call any model provider.
+
 ## Code Map
 
 ```txt

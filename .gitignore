@@ -6,3 +6,4 @@ reports/*
 !reports/.gitkeep
 .env
 forwriteup/
+.DS_Store
